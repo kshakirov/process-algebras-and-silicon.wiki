@@ -137,4 +137,3 @@ scheduling policy.
   for the Asynchronous Pi-Calculus](https://www.sciencedirect.com/science/article/pii/S0304397597002235).
 - Péter Bereczky et al., [A Formalisation of Core Erlang, a Concurrent Actor
   Language](https://www.mdpi.com/2073-431X/13/11/276).
-
